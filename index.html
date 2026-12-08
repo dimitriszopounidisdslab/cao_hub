@@ -69,7 +69,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:
  <a href="#top" aria-label="Crete Aviation Observatory, back to top"><img src="cao-logo-reversed.svg" alt="Crete Aviation Observatory" width="152" height="40"></a>
  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
  <ul id="menu">
-  <li><a href="#approach">Approach</a></li><li><a href="#data">Data</a></li><li><a href="#survey-2026">Survey 2026</a></li><li><a href="#adh">ADH</a></li>
+  <li><a href="#approach">Approach</a></li><li><a href="#data">Data</a></li><li><a href="#tools">Tools</a></li><li><a href="#adh">ADH</a></li>
   <li><a href="#report">Report</a></li><li><a href="#founder">Founder</a></li><li><a class="cta" href="#contact">Contact</a></li>
  </ul></div></nav>
 
@@ -87,7 +87,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:
   <span class="tag">AVIATION &amp; TOURISM RESEARCH</span>
   <h1>From data<br>to <span>decisions</span></h1>
   <p class="lead">The Crete Aviation Observatory is an independent research and analytics initiative, founded in Chania in 2021. We turn flight schedules, airport statistics and passenger surveys into clear readings for airports, hoteliers and destination planners.</p>
-  <div class="acts"><a class="btn" href="#approach">How we work</a><a class="btn ghost" href="#survey-2026">Survey 2026</a></div>
+  <div class="acts"><a class="btn" href="#approach">How we work</a><a class="btn ghost" href="#tools">Our tools</a></div>
  </div>
  <img class="mark" src="cao-symbol-reversed.svg" alt="" width="440" height="440">
 </div></header>
@@ -122,10 +122,10 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:
 
 <section class="band cloud" id="data" style="padding-top:clamp(48px,6vw,80px)"><div class="wrap">
  <span class="tag">THE DATA</span>
- <h2>Seven survey waves and a full season of schedules</h2>
+ <h2>Survey data and a full season of schedules</h2>
  <div class="kpis" style="margin-top:28px">
   <div class="kpi"><span class="tg">PASSENGER SURVEY</span><b>14,000+</b><span>responses</span><small>departure gates, Chania, since 2020</small></div>
-  <div class="kpi"><span class="tg">PASSENGER SURVEY</span><b>7</b><span>annual waves</span><small>2020 to 2026</small></div>
+  <div class="kpi"><span class="tg">SCHEDULED CAPACITY</span><b>16,000+</b><span>flight movements</span><small>analysed, CHQ + HER, summer 2026</small></div>
   <div class="kpi"><span class="tg">SCHEDULED CAPACITY</span><b>2.18M</b><span>seats mapped</span><small>CHQ + HER, summer 2026</small></div>
   <div class="kpi"><span class="tg">COMPOSITE INDEX</span><b>8+</b><span>proprietary indicators</span><small>including the CVI</small></div>
  </div>
@@ -141,22 +141,26 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:
 .fg b{display:block;font-size:clamp(34px,3.8vw,46px);line-height:1;font-weight:600}
 .fg p{margin:10px 0 0;color:var(--gr);font-size:15.5px}
 .note{font-size:15px;color:var(--gr);margin-top:22px}
+.tl{border-top:1px solid var(--ru)}
+.tr{padding:18px 0;border-bottom:1px solid var(--ru)}
+.tr h3{font-size:20px;margin-bottom:4px}.tr p{margin:0;color:var(--gr)}
 @media (max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
-<section class="band" id="survey-2026"><div class="wrap">
+<section class="band" id="tools"><div class="wrap two">
  <div>
-  <span class="tag" style="color:var(--sv)">PASSENGER SURVEY 2026</span>
-  <h2>The 2026 passenger survey at Chania</h2>
-  <p class="lead">Some 2,000 departing passengers at Chania International Airport “Daskalogiannis” took part in the CAO survey in 2026. A few headline results:</p>
-  <div class="figs">
-   <div class="fg"><b>3.69<span style="font-size:.5em;color:var(--gr);font-weight:400"> / 5</span></b><p>Overall satisfaction with the airline</p></div>
-   <div class="fg"><b>3.36<span style="font-size:.5em;color:var(--gr);font-weight:400"> / 5</span></b><p>Perceived value for money</p></div>
-   <div class="fg"><b>15.1%</b><p>say an airline’s environmental policy strongly influences their choice</p></div>
-   <div class="fg"><b>81.2%</b><p>spent most of their stay in the Chania region</p></div>
-  </div>
-  <p class="note">The full 2026 report, with results by airline, source market and travel segment, is available on request.</p>
+  <span class="tag">TOOLS</span>
+  <h2>Analytical tools built in-house</h2>
+  <p class="lead">Every CAO study runs on tools we develop ourselves. They are shown here as capabilities; results reach clients through our reports and projects.</p>
+ </div>
+ <div class="tl">
+  <div class="tr"><h3>CAO Data Explorer</h3><p>Reads flight schedules and traffic statistics in any common format, with a reference layer of more than 4,000 airports, 170 airlines and 110 aircraft types.</p></div>
+  <div class="tr"><h3>Network stress test</h3><p>Estimates the passengers at risk if an airline leaves a route or a source market.</p></div>
+  <div class="tr"><h3>Composite Vulnerability Index (CVI)</h3><p>Concentration, fragility and charter exposure combined into one 0 to 100 score for each market.</p></div>
+  <div class="tr"><h3>Monthly capacity monitor</h3><p>Seat capacity by market, airline and week, with seasonality signals and route-level exit risk.</p></div>
+  <div class="tr"><h3>Day typologies</h3><p>Machine-learning clustering of the operating calendar, ready for demand forecasting.</p></div>
  </div>
 </div></section>
+
 
 <style>
 .rows{border-top:1px solid #2B343E;margin-top:8px}
