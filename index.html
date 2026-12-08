@@ -1,283 +1,654 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Crete Aviation Observatory | Aviation &amp; Tourism Research</title>
-<meta name="description" content="The Crete Aviation Observatory (CAO) is an independent research and analytics initiative, founded in Chania in 2021, that turns flight schedules, airport statistics and passenger surveys into clear readings for decision makers.">
-<meta name="theme-color" content="#1A2027">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Crete Aviation Observatory | Aviation &amp; Tourism Research">
-<meta property="og:description" content="Independent aviation and tourism research from Crete, since 2021.">
-<meta property="og:image" content="https://dimitriszopounidisdslab.github.io/cao_hub/og-image.png">
-<meta property="og:url" content="https://dimitriszopounidisdslab.github.io/cao_hub/">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="favicon.ico" sizes="48x48">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="apple-touch-icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;600&family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap" rel="stylesheet">
-<style>
-/* CAO identity 2027: graphite #1A2027, cobalt #24519A, sky #A8C8EA (on graphite only), cloud #F3F5F6, grey #5C6670, rule #D5DADE.
-   Type: Source Sans 3, Source Serif 4, Source Code Pro. Square corners, no shadows, no gradients. */
-:root{--g:#1A2027;--co:#24519A;--sky:#A8C8EA;--cl:#F3F5F6;--gr:#5C6670;--ru:#D5DADE;--sv:#5F8FCF;--mute:#C6CED6}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:#fff;color:var(--g);font:17px/1.55 "Source Sans 3",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
-h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:16px}
-p{margin:0 0 14px}
-a{color:var(--co)}
-.wrap{max-width:1240px;margin:0 auto;padding:0 max(5vw,20px)}
-.band{padding:clamp(56px,8vw,112px) 0}
-.cloud{background:var(--cl)}.dark{background:var(--g);color:#F3F5F6}
-.lead{font:19px/1.6 "Source Serif 4",Georgia,serif;color:var(--gr);max-width:62ch}
-.dark .lead{color:var(--mute)}
-.tag{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.1em;border:1.5px solid currentColor;padding:3px 10px;margin-bottom:18px;color:var(--co)}
-.dark .tag{color:var(--sky)}
-.mono{font-family:"Source Code Pro",Consolas,monospace}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 22px;background:var(--co);color:#fff;text-decoration:none;font-weight:600;border-radius:2px}
-.btn:hover{background:#1C4280}
-.btn.ghost{background:transparent;color:#F3F5F6;border:1px solid #4A535D}
-.btn.ghost:hover{border-color:var(--sky)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--co);outline-offset:3px}
-.dark a:focus-visible{outline-color:var(--sky)}
-.skip{position:absolute;left:-999px;top:8px;background:var(--co);color:#fff;padding:10px 16px;z-index:100}.skip:focus{left:8px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimitris Zopounidis | PhD Candidate</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpg" href="profile.jpg">
+
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --aviation-blue: #0073b9;
+            --deep-blue: #005b92;
+            --alpha-blue: #004685;
+            --sky-blue: #00a4e3;
+        }
+
+        body { font-family: 'Inter', sans-serif; background-color: #ffffff; color: var(--deep-blue); scroll-behavior: smooth; font-style: normal !important; }
+        h1, h2, h3, h4, p, span, a { font-style: normal !important; }
+        h1, h2, h3, h4 { font-family: 'Outfit', sans-serif; }
+
+        /* Global removal of italics and faded effects */
+        * { font-style: normal !important; text-decoration: none !important; }
+
+        .nav-link { 
+            font-size: 11px; font-weight: 700; letter-spacing: 0.1em; 
+            text-transform: uppercase; color: var(--deep-blue); opacity: 1; transition: all 0.3s;
+        }
+        .nav-link:hover { color: var(--aviation-blue); }
+
+        .premium-card { 
+            background: #ffffff; border: 1.5px solid #e2e8f0; 
+            transition: all 0.4s ease; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+        .premium-card:hover { 
+            border-color: var(--aviation-blue); transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(0, 115, 185, 0.1);
+        }
+
+        .pipeline-tag {
+            background: var(--aviation-blue); color: #ffffff;
+            font-size: 10px; font-weight: 800; padding: 4px 10px; border-radius: 4px;
+            text-transform: uppercase; letter-spacing: 0.05em;
+        }
+
+        .network-logo {
+            filter: none; /* Removed grayscale */
+            opacity: 1;    /* Removed transparency */
+            transition: all 0.4s ease;
+        }
+        .network-logo:hover {
+            transform: scale(1.08);
+        }
+    </style>
 </head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
+<body id="top" class="antialiased">
 
-<style>
-.nav{position:sticky;top:0;z-index:50;background:var(--g);border-bottom:1px solid #2B343E}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
-.nav img{height:34px;display:block}
-.nav ul{display:flex;gap:28px;list-style:none;margin:0;padding:0;align-items:center}
-.nav ul a{color:#E2E7EB;text-decoration:none;font-size:15.5px;padding:10px 0}
-.nav ul a:hover{color:var(--sky)}
-.nav .cta{background:var(--co);color:#fff!important;padding:10px 16px!important;border-radius:2px;font-weight:600}
-.menu-btn{display:none;background:none;border:1px solid #4A535D;color:#F3F5F6;font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:2px;cursor:pointer}
-@media (max-width:960px){
- .menu-btn{display:block}
- .nav ul{display:none;position:absolute;left:0;right:0;top:68px;background:var(--g);flex-direction:column;align-items:flex-start;gap:0;padding:8px max(5vw,20px) 20px;border-bottom:1px solid #2B343E}
- .nav ul.open{display:flex}.nav ul li{width:100%}.nav ul a{display:block;padding:14px 0;font-size:18px;border-top:1px solid #2B343E}
- .nav .cta{display:inline-block;margin-top:14px;border-top:0}
-}
-</style>
-<nav class="nav" aria-label="Main navigation"><div class="wrap">
- <a href="#top" aria-label="Crete Aviation Observatory, back to top"><img src="cao-logo-reversed.svg" alt="Crete Aviation Observatory" width="152" height="40"></a>
- <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
- <ul id="menu">
-  <li><a href="#approach">Approach</a></li><li><a href="#data">Data</a></li><li><a href="#survey-2026">Survey 2026</a></li><li><a href="#adh">ADH</a></li>
-  <li><a href="#report">Report</a></li><li><a href="#founder">Founder</a></li><li><a class="cta" href="#contact">Contact</a></li>
- </ul></div></nav>
+<!-- Navigation -->
+<nav class="fixed w-full z-50 bg-white shadow-sm border-b border-blue-100">
+    <div class="max-w-6xl mx-auto px-8 h-20 flex items-center justify-between">
+        
+        <a href="#top" class="font-bold text-xl tracking-tighter text-aviation flex items-center gap-3 h-full">
+    
+    <div class="w-9 h-9 rounded-xl bg-[#0073b9] text-white flex items-center justify-center font-black text-sm tracking-tight shadow-sm">
+        DZ
+    </div>
 
-<style>
-.hero{padding:clamp(64px,10vw,140px) 0 clamp(56px,8vw,110px);position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(46px,7.4vw,96px);line-height:.98;letter-spacing:-.01em;margin-bottom:26px}
-.hero h1 span{color:var(--sky)}
-.hero .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.hero .mark{width:100%;max-width:440px;justify-self:end}
-@media (max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .mark{max-width:200px;justify-self:start;order:-1}}
-</style>
-<header class="hero dark" id="top"><div class="wrap">
- <div>
-  <span class="tag">AVIATION &amp; TOURISM RESEARCH</span>
-  <h1>From data<br>to <span>decisions</span></h1>
-  <p class="lead">The Crete Aviation Observatory is an independent research and analytics initiative, founded in Chania in 2021. We turn flight schedules, airport statistics and passenger surveys into clear readings for airports, hoteliers and destination planners.</p>
-  <div class="acts"><a class="btn" href="#approach">How we work</a><a class="btn ghost" href="#survey-2026">Survey 2026</a></div>
- </div>
- <img class="mark" src="cao-symbol-reversed.svg" alt="" width="440" height="440">
-</div></header>
 
-<main id="main">
-<style>
-.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ru)}
-.kpi{padding:26px 24px 24px 0;border-bottom:1px solid var(--ru)}
-.kpi b{display:block;font-size:clamp(34px,4vw,48px);line-height:1;font-weight:600}
-.kpi span{display:block;margin-top:8px;font-weight:600}
-.kpi small{display:block;color:var(--gr);font-size:14px;margin-top:2px}
-.kpi .tg{font-size:11.5px;font-weight:600;letter-spacing:.1em;color:var(--co);display:block;margin-bottom:12px}
-@media (max-width:820px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:40px}
-.step{background:var(--cl);padding:26px 24px}
-.step .n{font-family:"Source Code Pro",monospace;color:var(--co);font-weight:600}
-.step h3{font-size:24px;margin:14px 0 8px}.step p{color:var(--gr);margin:0}
-@media (max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="approach"><div class="wrap">
- <span class="tag">APPROACH</span>
- <h2>From raw microdata to decisions that can be defended</h2>
- <p class="lead">We build our own analytical tools to read the whole aviation value chain at Crete: traffic, connectivity, airline dynamics, passenger behaviour, and their effect on the regional economy.</p>
- <div class="steps">
-  <div class="step"><span class="n">01</span><h3>Collect</h3><p>Flight schedules and movement lists for Chania and Heraklion; passenger surveys at the departure gates.</p></div>
-  <div class="step"><span class="n">02</span><h3>Analyse</h3><p>Capacity by market, airline, route, day and hour.</p></div>
-  <div class="step"><span class="n">03</span><h3>Index</h3><p>Composite indicators: vulnerability, resilience, connectivity, day typologies.</p></div>
-  <div class="step"><span class="n">04</span><h3>Act</h3><p>Monthly reports and recommendations for each stakeholder.</p></div>
- </div>
-</div></section>
+</a>
 
-<section class="band cloud" id="data" style="padding-top:clamp(48px,6vw,80px)"><div class="wrap">
- <span class="tag">THE DATA</span>
- <h2>Seven survey waves and a full season of schedules</h2>
- <div class="kpis" style="margin-top:28px">
-  <div class="kpi"><span class="tg">PASSENGER SURVEY</span><b>14,000+</b><span>responses</span><small>departure gates, Chania, since 2020</small></div>
-  <div class="kpi"><span class="tg">PASSENGER SURVEY</span><b>7</b><span>annual waves</span><small>2020 to 2026</small></div>
-  <div class="kpi"><span class="tg">SCHEDULED CAPACITY</span><b>2.18M</b><span>seats mapped</span><small>CHQ + HER, summer 2026</small></div>
-  <div class="kpi"><span class="tg">COMPOSITE INDEX</span><b>8+</b><span>proprietary indicators</span><small>including the CVI</small></div>
- </div>
-</div></section>
+        <div class="hidden md:flex items-center gap-10 h-full">
+           <a href="#about-brief" class="nav-link flex items-center h-full">About</a>
 
-<style>
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:start}
-@media (max-width:900px){.two{grid-template-columns:minmax(0,1fr);gap:28px}}
-.photo{margin:0}.photo img{width:100%;height:auto;display:block}
-.photo figcaption{font-size:13.5px;color:var(--gr);margin-top:8px}
-.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ru);margin-top:26px}
-.fg{padding:22px 20px 20px 0;border-bottom:1px solid var(--ru)}
-.fg b{display:block;font-size:clamp(34px,3.8vw,46px);line-height:1;font-weight:600}
-.fg p{margin:10px 0 0;color:var(--gr);font-size:15.5px}
-.note{font-size:15px;color:var(--gr);margin-top:22px}
-@media (max-width:760px){.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style>
-<section class="band" id="survey-2026"><div class="wrap">
- <div>
-  <span class="tag" style="color:var(--sv)">PASSENGER SURVEY 2026</span>
-  <h2>The 2026 passenger survey at Chania</h2>
-  <p class="lead">Some 2,000 departing passengers at Chania International Airport “Daskalogiannis” took part in the CAO survey in 2026. A few headline results:</p>
-  <div class="figs">
-   <div class="fg"><b>3.69<span style="font-size:.5em;color:var(--gr);font-weight:400"> / 5</span></b><p>Overall satisfaction with the airline</p></div>
-   <div class="fg"><b>3.36<span style="font-size:.5em;color:var(--gr);font-weight:400"> / 5</span></b><p>Perceived value for money</p></div>
-   <div class="fg"><b>15.1%</b><p>say an airline’s environmental policy strongly influences their choice</p></div>
-   <div class="fg"><b>81.2%</b><p>spent most of their stay in the Chania region</p></div>
-  </div>
-  <p class="note">The full 2026 report, with results by airline, source market and travel segment, is available on request.</p>
- </div>
-</div></section>
+<a href="#recognition" class="nav-link flex items-center h-full">
+    Awards
+</a>
 
-<style>
-.rows{border-top:1px solid #2B343E;margin-top:8px}
-.row{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;padding:20px 0;border-bottom:1px solid #2B343E}
-.row .n{font-family:"Source Code Pro",monospace;color:var(--sky);font-weight:600}
-.row h3{font-size:20px;margin-bottom:4px}.row p{margin:0;color:var(--mute)}
-</style>
-<section class="band dark" id="report"><div class="wrap two">
- <div>
-  <span class="tag">FLAGSHIP DELIVERABLE</span>
-  <h2>Monthly Aviation &amp; Tourism Report</h2>
-  <p class="lead">A monthly briefing for airport, hotel and destination leadership. Each issue turns operational data into a clear reading of where the market is moving and what it means for the next planning cycle.</p>
-  <a class="btn" href="mailto:zopounidis.analytics@gmail.com?subject=Sample%20request%20%7C%20CAO%20Monthly%20Report" style="margin-top:12px">Request a sample by email</a>
- </div>
- <div class="rows">
-  <div class="row"><span class="n">01</span><div><h3>Route network and connectivity</h3><p>Capacity, frequencies and market development across the season.</p></div></div>
-  <div class="row"><span class="n">02</span><div><h3>Airline concentration and risk</h3><p>Market-structure indicators that track dependence and resilience.</p></div></div>
-  <div class="row"><span class="n">03</span><div><h3>Aviation and tourism alignment</h3><p>Airline seat flows linked to hotel demand and destination planning.</p></div></div>
-  <div class="row"><span class="n">04</span><div><h3>Outlook</h3><p>What the next planning window looks like, stated as decisions.</p></div></div>
- </div>
-</div></section>
+<a href="#strategic-roles" class="nav-link text-blue-600 font-black flex items-center h-full">
+    Industry Projects
+</a>
+<a href="#group" class="nav-link flex items-center h-full">
+    Group
+</a>
+<a href="#advisory" class="nav-link flex items-center h-full">
+    Advisory
+</a>
+            <a href="#network" class="nav-link flex items-center h-full">
+    Research Network
+</a>
+<a href="#book" class="nav-link flex items-center h-full">
+    Book
+</a>
 
-<style>
-.adh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:56px;align-items:start}
-.adh .big{font-family:"Source Code Pro",monospace;font-size:clamp(64px,10vw,132px);font-weight:600;line-height:.9;letter-spacing:-.02em;color:var(--g)}
-.adh .big small{display:block;font-family:"Source Sans 3",Arial,sans-serif;font-size:20px;letter-spacing:0;font-weight:600;margin-top:14px}
-.adh ul{list-style:none;margin:22px 0 0;padding:0;border-top:1px solid var(--ru)}
-.adh li{padding:13px 0;border-bottom:1px solid var(--ru)}
-@media (max-width:860px){.adh{grid-template-columns:minmax(0,1fr);gap:24px}}
-</style>
-<section class="band cloud" id="adh"><div class="wrap adh">
- <div class="big">ADH<small>Aviation Data Hub</small></div>
- <div>
-  <span class="tag">ANALYTICAL PLATFORM</span>
-  <h2>From aviation data to strategic decisions</h2>
-  <p class="lead">The Aviation Data Hub brings airport, airline, market and passenger data into a single analytical workspace. It was developed by Zopounidis Analytics &amp; Advisory in collaboration with the Crete Aviation Observatory, and is built on doctoral research at the Data Science Laboratory of the Technical University of Crete.</p>
-  <ul>
-   <li>Executive overview of airports, airlines and markets</li>
-   <li>Forecasting and scenario analysis</li>
-   <li>Stress tests and what-if decision simulation</li>
-   <li>Validated statistical and mathematical methods</li>
-  </ul>
- </div>
-</div></section>
+            
 
-<style>
-.award{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:48px;align-items:center}
-.award img{width:100%;height:auto;display:block;border:1px solid var(--ru)}
-.award blockquote{margin:0 0 24px;font:20px/1.55 "Source Serif 4",Georgia,serif;color:var(--g);border-left:2px solid var(--co);padding-left:18px}
-.chips{display:flex;flex-wrap:wrap;gap:10px}.chips span{font-size:14px;font-weight:600;border:1px solid var(--ru);padding:6px 12px}
-.chips span:first-child{background:var(--g);color:#fff;border-color:var(--g)}
-@media (max-width:760px){.award{grid-template-columns:minmax(0,1fr)}.award img{max-width:260px}}
-</style>
-<section class="band" id="recognition"><div class="wrap award">
- <img src="iahc_award.jpg" width="1206" height="1681" alt="SkyImpact Challenge 2026 award certificate">
- <div>
-  <span class="tag">RECOGNITION</span>
-  <h2>SkyImpact Challenge 2026</h2>
-  <blockquote>“In recognition of excellent innovation and contribution to the future of aviation.”</blockquote>
-  <div class="chips"><span>3rd prize</span><span>Project: Door-to-Gate</span><span>IAHC international recognition</span></div>
- </div>
-</div></section>
+        
+        </div>
+        <button id="mobile-menu-button" class="md:hidden text-blue-700 text-2xl">
+    <i class="fas fa-bars"></i>
+</button>
 
-<style>
-.founder{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start}
-.founder img{width:100%;height:auto;display:block}
-.roles{border-top:1px solid var(--ru);margin:8px 0 28px}
-.role{padding:14px 0;border-bottom:1px solid var(--ru)}
-.role h3{font-size:18px;margin-bottom:2px}.role p{margin:0;color:var(--gr);font-size:15.5px}
-.links{display:flex;flex-wrap:wrap;gap:12px}
-.links a.btn.alt{background:transparent;color:var(--g);border:1px solid var(--ru)}
-@media (max-width:860px){.founder{grid-template-columns:minmax(0,1fr)}.founder img{max-width:360px}}
-</style>
-<section class="band cloud" id="founder"><div class="wrap founder">
- <img src="Dimitris%20copy.JPG" width="1129" height="1129" alt="Dimitris Zopounidis, founder of the Crete Aviation Observatory">
- <div>
-  <span class="tag">FOUNDER</span>
-  <h2>Dimitris Zopounidis</h2>
-  <div class="roles">
-   <div class="role"><h3>Founder and Lead Researcher</h3><p>Crete Aviation Observatory (CAO)</p></div>
-   <div class="role"><h3>PhD Candidate, Data Science Laboratory</h3><p>Technical University of Crete, Data-to-Decision Strategy</p></div>
-   <div class="role"><h3>Strategic Aviation Data Analyst</h3><p>SeaCrete Hotels | Hania Hotels Association | Cretan Hotel Association</p></div>
-   <div class="role"><h3>Researcher in projects</h3><p>Alpha Bank</p></div>
-   <div class="role"><h3>Member</h3><p>EURO Working Group on Multiple Criteria Decision Aiding (EWG-MCDA)</p></div>
-   <div class="role"><h3>Author</h3><p><em>Artificial Intelligence and Applications in Management</em></p></div>
-   <div class="role"><h3>Founder</h3><p><a href="https://dimitriszopounidisdslab.github.io/zopounidis-group/" target="_blank" rel="noopener">Zopounidis Group</a></p></div>
-  </div>
-  <div class="links">
-   <a class="btn" href="https://dimitriszopounidisdslab.github.io/dzopounidis.github.io/" target="_blank" rel="noopener">Scientific portfolio</a>
-   <a class="btn alt" href="https://www.linkedin.com/in/dimitriszopounidis/" target="_blank" rel="noopener">LinkedIn</a>
-  </div>
- </div>
-</div></section>
+<div id="mobile-menu" class="hidden absolute top-20 left-0 w-full bg-white border-b border-blue-100 shadow-lg md:hidden">
 
-<section class="band dark" id="contact"><div class="wrap" style="max-width:900px">
- <span class="tag">CONTACT</span>
- <h2 style="font-size:clamp(32px,4.4vw,54px)">Behind every dataset, there is a decision waiting to be made.</h2>
- <p class="lead">If your organisation works in aviation or tourism in Crete, or depends on them, the information you need probably already exists. Write to us and we will turn it into your next decision.</p>
- <a class="btn" href="mailto:zopounidis.analytics@gmail.com?subject=Enquiry%20%7C%20CAO" style="margin-top:14px">Start the conversation</a>
- <p style="margin-top:26px;color:var(--mute)">Email: <a href="mailto:zopounidis.analytics@gmail.com" style="color:var(--sky)">zopounidis.analytics@gmail.com</a><br><span style="font-size:15px">All enquiries are answered personally, by email.</span></p>
-</div></section>
-</main>
+<a href="#about-brief" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+    About
+</a>
 
-<style>
-footer{background:var(--g);color:var(--mute);border-top:1px solid #2B343E;padding:40px 0;font-size:14.5px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
-footer img{height:36px;display:block}footer a{color:#E2E7EB}
-</style>
-<footer><div class="wrap">
- <a href="https://dimitriszopounidisdslab.github.io/zopounidis-group/" target="_blank" rel="noopener" aria-label="Crete Aviation Observatory, a member of Zopounidis Group"><img src="cao-logo-endorsed-reversed.svg" alt="Crete Aviation Observatory, a member of Zopounidis Group" style="height:40px;width:auto"></a>
- <div style="text-align:right">© 2027 Crete Aviation Observatory | Chania, Crete | Est. 2021<br><a href="mailto:zopounidis.analytics@gmail.com">zopounidis.analytics@gmail.com</a></div>
-</div></footer>
+<a href="#recognition" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+    Awards
+</a>
 
+<a href="#strategic-roles" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+    Industry Projects
+</a>
+<a href="#group" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+    Group
+</a>
+<a href="#advisory" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+    Advisory
+</a>
+    <a href="#network" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+        Research Network
+    </a>
+
+    <a href="#book" class="block px-8 py-5 text-sm font-bold uppercase tracking-wider text-slate-800 border-b border-gray-100">
+        Book
+    </a>
+
+</div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<header id="hero" class="pt-48 pb-24 border-b border-blue-50 bg-[#f8fbff]">
+    <div class="max-w-6xl mx-auto px-8 grid md:grid-cols-12 gap-16 items-center">
+        
+        <div class="md:col-span-7">
+
+            <div class="inline-flex items-center border border-blue-100 bg-white/80 rounded-full px-5 py-2 mb-6 shadow-sm">
+                <span class="text-[11px] tracking-[0.18em] uppercase text-slate-500 font-semibold">
+                    PhD Researcher, Founder of Zopounidis Group | Business Analytics & Data-to-Decision Science
+                </span>
+            </div>
+
+            <h1 class="text-6xl md:text-8xl font-bold tracking-tight mb-8 text-slate-900">
+                Dimitris <br>
+                <span style="color: var(--aviation-blue);">Zopounidis</span>
+            </h1>
+
+            <p class="text-xl md:text-2xl text-slate-800 font-medium max-w-xl mb-10 leading-relaxed">
+                Transforming data into strategic decisions and sustainable growth.
+            </p>
+
+            <div class="flex flex-wrap gap-4">
+                
+
+                <a href="CV_Zopounidis.pdf"
+   target="_blank"
+   class="bg-white text-blue-700 border border-blue-200 px-8 py-3 rounded-lg font-bold text-sm hover:bg-blue-50 transition flex items-center gap-3 shadow-sm">
+    <i class="fas fa-file-download"></i> Download Curriculum Vitae
+</a>
+            </div>
+
+        </div>
+
+        <div class="md:col-span-5 relative">
+            <div class="relative p-2 bg-white border-2 border-blue-100 rounded-3xl shadow-2xl">
+                <img src="profile.jpg" alt="Dimitris Zopounidis" class="w-full h-auto rounded-2xl shadow-sm">
+            </div>
+        </div>
+
+    </div>
+</header>
+<!-- Recognition Section -->
+<section id="recognition" class="py-24 bg-white border-b border-blue-50">
+    <div class="max-w-6xl mx-auto px-8">
+
+        <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-blue-600 mb-12">
+            Honors & Awards
+        </h2>
+
+        <div class="premium-card rounded-[2.5rem] p-10 md:p-14 border-l-4 border-l-[#0073b9]">
+
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+
+                <!-- Text Content -->
+                <div class="md:w-2/3">
+
+                    <span class="inline-block bg-blue-600 text-white text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest mb-6">
+                        Award of Excellence
+                    </span>
+
+                    <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">
+                        SkyImpact Challenge 2026
+                    </h3>
+
+                    <p class="text-blue-700 font-bold uppercase tracking-wide text-sm mb-6">
+                        3rd Place among 10 finalist teams
+                    </p>
+
+                    <p class="text-slate-700 leading-relaxed font-medium mb-5">
+                        Recognised as a member of an interdisciplinary team for an innovative proposal supporting the vision and development of the New Heraklion International Airport in Crete.
+                    </p>
+
+                    <p class="text-slate-700 leading-relaxed font-medium mb-5">
+                        The distinction highlights the role of research, innovation and interdisciplinary collaboration in shaping the future of aviation and sustainable airport development.
+                    </p>
+
+                    <div class="mt-8 grid md:grid-cols-2 gap-6">
+
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+                                Organised by
+                            </p>
+                            <p class="text-sm font-semibold text-slate-800">
+                                Heraklion International Airport, Crete and Bizrupt
+                            </p>
+                        </div>
+
+                        <div>
+                            <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+                                Research Area
+                            </p>
+                            <p class="text-sm font-semibold text-slate-800">
+                                Aviation Data Analytics, Innovation & Airport Sustainability
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="mt-8">
+                        <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+                            Team
+                        </p>
+
+                        <p class="text-sm text-slate-700 leading-relaxed font-medium">
+                            Dr Evangelia Pantelaki, Dr Manolis Karachalios, Dr Elen P. Paraschi, Dr. Konstantinos N. Malagas and PhD(c) Dimitris Zopounidis.
+                        </p>
+                    </div>
+
+                    <div class="mt-8 p-5 rounded-2xl bg-[#f8fbff] border border-blue-100">
+
+    <div>
+        <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+            Official Recognition & Project
+        </p>
+
+        <p class="text-sm text-slate-700 font-medium leading-relaxed">
+            Featured by the Technical University of Crete for the distinction at the SkyImpact Challenge for the New Heraklion International Airport.
+            Explore the Door-to-Gate Check-in concept and project website.
+        </p>
+    </div>
+
+    <div class="mt-5 flex flex-wrap gap-3">
+
+        <a href="https://www.tuc.gr/en/university/in-the-spotlight/item/doctoral-researcher-from-the-technical-university-of-cretes-data-science-laboratory-receives-distinction-at-the-skyimpact-challenge-for-the-new-heraklion-international-airport"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-blue-600 text-white px-5 py-3 rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-blue-700 transition shadow-sm">
+            View TUC Feature
+            <i class="fas fa-arrow-up-right-from-square"></i>
+        </a>
+
+        <a href="https://dimitriszopounidisdslab.github.io/door-to-gate/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 bg-white text-blue-700 border border-blue-300 px-5 py-3 rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-blue-50 transition shadow-sm">
+            Visit Door-to-Gate
+            <i class="fas fa-plane-departure"></i>
+        </a>
+
+    </div>
+
+</div>
+
+                </div>
+
+                <!-- Award Image -->
+                <div class="md:w-1/3 w-full">
+
+                    <img
+                        src="award_of_excellence.jpg"
+                        alt="Award of Excellence - SkyImpact Challenge 2026"
+                        class="w-full rounded-[2rem] shadow-xl border border-slate-200"
+                    >
+
+                    <p class="text-xs text-center text-slate-500 mt-4 uppercase tracking-wide">
+                        Award of Excellence | SkyImpact Challenge 2026
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+    <!-- About Section -->
+<section id="about-brief" class="py-24 bg-white border-b border-blue-50">
+    <div class="max-w-6xl mx-auto px-8">
+        <div class="max-w-4xl">
+            <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-blue-600 mb-8">
+                About
+            </h2>
+
+            <p class="text-xl md:text-2xl text-slate-800 leading-relaxed font-medium">
+                 
+
+Dimitris Zopounidis is a PhD Candidate at the Data Science Laboratory - DS Lab of the Technical University of Crete, Member, EURO Working Group on Multiple Criteria Decision Aiding (EWG-MCDA), Researcher on strategic projects carried out in collaboration with Alpha Bank and Founder of the Crete Aviation Observatory (CAO). His work lies at the intersection of Business Analytics, Artificial Intelligence, Banking Research, Financial and Aviation Analytics, focusing on the transformation of data into knowledge, data-driven decision-making, data-informed policymaking, and sustainable growth. He is also the Founder of <a href="https://dimitriszopounidisdslab.github.io/zopounidis-group/" target="_blank" rel="noopener noreferrer" class="text-blue-700 font-semibold hover:text-blue-900">Zopounidis Group</a>, home to Zopounidis Analytics &amp; Advisory, the Crete Aviation Observatory and Aviationlife.gr.
+            </p>
+        </div>
+    </div>
+</section>
+    <!-- Strategic Roles -->
+    <section id="strategic-roles" class="py-32 max-w-6xl mx-auto px-8 bg-white">
+        <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-blue-600 mb-12">Academia-Industry Research Collaboration </h2>
+        <div class="grid md:grid-cols-2 gap-10">
+<!-- Alpha Bank -->
+<div class="premium-card p-12 rounded-[2.5rem] border-l-4 border-l-[#183D7A]">
+
+    <div class="flex justify-between items-start mb-10">
+        <img src="alpha_logo.png" alt="Alpha Bank Logo" class="h-10 w-auto">
+
+        <span class="text-[9px] font-bold bg-blue-600 text-white px-3 py-1 rounded-full uppercase tracking-widest">
+            Researcher
+        </span>
+    </div>
+
+    <h3 class="text-3xl font-semibold mb-3 text-slate-900">
+        Alpha Bank
+    </h3>
+
+    <p class="font-bold text-blue-700 mb-6 uppercase text-sm tracking-wide">
+        Researcher on Alpha Bank High-Impact Strategic Projects
+    </p>
+
+    <div class="w-20 h-1 bg-blue-700 rounded-full mb-8"></div>
+
+    <p class="text-slate-700 leading-relaxed font-medium mb-4">
+        He is the lead researcher on a project with Alpha Bank focusing on AI Risk Management Methodologies and Framework in alignment with the EU AI Act.
+    </p>
+
+    <p class="text-slate-700 leading-relaxed font-medium mb-4">
+        He is also Researcher of a large-scale Data-Driven Strategic and Data-to-Decision Analytics Study developed in collaboration with Alpha Bank to support strategy and decision-making.
+    </p>
+
+    <p class="text-slate-700 leading-relaxed font-medium mb-10">
+        Additionally, he contributes to the establishment and strengthening of the strategic relationship between Alpha Bank and the Technical University of Crete through collaborative initiatives and support activities related to the Memorandum of Understanding (MoU) between the two organizations.
+    </p>
+
+    <!-- Photo Section -->
+    <div class="mt-8">
+
+        <img
+            src="ceo_alpha_bank.png"
+            alt="Dimitris Zopounidis with Alpha Bank CEO"
+            class="w-full rounded-[2rem] shadow-xl border border-slate-200"
+        >
+
+        <div class="mt-4 text-center">
+
+            <p class="text-sm font-semibold text-slate-800">
+                Dimitris Zopounidis with Alpha Bank CEO Dr. Vassilios Psaltis
+            </p>
+
+            <p class="text-xs text-slate-500 mt-1 uppercase tracking-wide">
+                Economist Impact Conference • Chania | 29 May 2026
+            </p>
+
+<!-- Official Project Announcement -->
+<div class="mt-6 p-5 rounded-2xl bg-slate-50 border border-slate-200">
+
+    <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+        Official Alpha Bank Statement
+    </p>
+
+    <p class="text-sm text-slate-700 leading-relaxed mb-3">
+        Alpha Bank officially announced the launch of an independent study on Crete’s development model towards 2035, highlighting the role of data-driven analysis in supporting strategy, regional planning and long-term economic development.
+    </p>
+
+    <a href="deltio_typoy_alpha_bank_crete.pdf"
+       target="_blank"
+       class="text-xs font-bold text-blue-700 uppercase tracking-widest border-b border-blue-700">
+        View Official Statement
+        <i class="fas fa-file-pdf ml-2"></i>
+    </a>
+
+</div>
+
+<!-- Memorandum of Understanding -->
+<div class="mt-6 p-5 rounded-2xl bg-slate-50 border border-slate-200">
+
+    <p class="text-[10px] font-bold uppercase tracking-[0.25em] text-blue-700 mb-2">
+        Memorandum of Understanding (MoU)
+    </p>
+
+    <p class="text-sm text-slate-700 leading-relaxed mb-3">
+        Alpha Bank and the Technical University of Crete signed a Memorandum of Understanding establishing a strategic framework for collaboration in research, innovation and other initiatives.
+    </p>
+
+    <a href="deltio_typoy_deytero.pdf"
+       target="_blank"
+       class="text-xs font-bold text-blue-700 uppercase tracking-widest border-b border-blue-700">
+        View Official Press Release
+        <i class="fas fa-file-pdf ml-2"></i>
+    </a>
+
+</div>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+    <!-- CAO -->
+<div class="premium-card p-12 rounded-[2.5rem] border-l-4 border-l-[#0073b9]">
+
+    <div class="flex justify-between items-start mb-10">
+        <img src="cao_logo.png" alt="Crete Aviation Observatory logo" class="h-12 w-12 rounded-xl border border-slate-200">
+
+        <span class="text-[10px] font-bold bg-sky-600 text-white px-3 py-1 rounded-full uppercase tracking-widest">
+            Founder & Research Head
+        </span>
+    </div>
+
+    <h3 class="text-3xl font-semibold mb-3 text-slate-900">
+        Crete Aviation Observatory - CAO
+    </h3>
+
+    <p class="font-bold text-aviation mb-4 uppercase text-sm">
+        Founder and Head of Research
+    </p>
+
+    <p class="text-slate-700 leading-relaxed font-medium">
+        Leading primary data collection and research on aviation and tourism in Crete, including the annual passenger survey at Chania International Airport.
+        For the Crete Aviation Observatory (CAO) presentation deck, please contact: zopounidis.analytics@gmail.com
+    </p>
+
+    <div class="flex flex-wrap gap-4 mt-6">
+
+        <a href="cao_survey_2025.pdf"
+           target="_blank"
+           class="text-xs font-bold text-aviation uppercase tracking-widest hover:text-deep-blue border-b border-aviation">
+            2025 Research Report (in Greek)
+            <i class="fas fa-file-pdf ml-2"></i>
+        </a>
+
+        <a href="https://aviationlife.gr/category/crete-aviation-observatory/"
+           target="_blank"
+           class="text-xs font-bold text-aviation uppercase tracking-widest hover:text-deep-blue border-b border-aviation">
+            Explore Observatory's Archive
+            <i class="fas fa-arrow-right ml-2"></i>
+        </a>
+
+        <a href="https://dimitriszopounidisdslab.github.io/cao_hub/"
+           target="_blank"
+           class="text-xs font-bold text-aviation uppercase tracking-widest hover:text-deep-blue border-b border-aviation">
+            Visit CAO Website
+            <i class="fas fa-external-link-alt ml-2"></i>
+        </a>
+
+    </div>
+
+    <!-- Research Photo -->
+    <div class="mt-8">
+
+        <img
+            src="cao_research_field.jpg"
+            alt="CAO Field Research"
+            class="w-full rounded-[2rem] shadow-xl border border-slate-200"
+        >
+
+        <div class="mt-4 text-center">
+
+            <p class="text-sm font-semibold text-slate-800">
+                CAO Field Research at Chania International Airport ©
+            </p>
+
+            <p class="text-xs text-slate-500 mt-1 uppercase tracking-wide">
+                Primary Data Collection | Aviation Analytics
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+</div>
+    </section>
+    <!-- Zopounidis Group -->
+    <section id="group" class="py-24 bg-white border-t border-blue-50">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-blue-600 mb-12">Zopounidis Group</h2>
+            <div class="premium-card rounded-[2.5rem] p-10 md:p-14 border-l-4 border-l-[#0B0E13]">
+                <span class="inline-block bg-[#0B0E13] text-white text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest mb-6">Founder</span>
+                <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-3">From data to defensible decisions.</h3>
+                <p class="text-slate-700 leading-relaxed font-medium mb-10 max-w-3xl">Zopounidis Group is the collective name for the three ventures founded by Dimitris Zopounidis. Each operates independently under its own name, sharing one method: quantitative data, explicit assumptions and analysis built around the decision it has to inform.</p>
+                <div class="grid md:grid-cols-3 gap-6 mb-10">
+                    <a href="https://dimitriszopounidisdslab.github.io/zopounidis-analytics/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl border border-slate-200 hover:border-[#0B0E13] transition">
+                        <img src="zopounidis-logo-300.jpg" alt="Zopounidis Analytics &amp; Advisory logo" class="h-14 w-14 rounded-xl border border-slate-200">
+                        <div><p class="text-sm font-bold text-slate-900">Zopounidis Analytics &amp; Advisory</p><p class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Advisory</p></div>
+                    </a>
+                    <a href="https://dimitriszopounidisdslab.github.io/cao_hub/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl border border-slate-200 hover:border-[#0B0E13] transition">
+                        <img src="cao_logo.png" alt="Crete Aviation Observatory logo" class="h-14 w-14 object-cover rounded-xl border border-slate-200">
+                        <div><p class="text-sm font-bold text-slate-900">Crete Aviation Observatory</p><p class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Aviation &amp; tourism research</p></div>
+                    </a>
+                    <a href="https://aviationlife.gr/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-4 p-5 rounded-2xl border border-slate-200 hover:border-[#0B0E13] transition">
+                        <img src="Aviation_Life_Profile_Pic_2.jpg" alt="Aviationlife.gr logo" class="h-14 w-14 object-contain rounded-xl border border-slate-200 bg-white p-1">
+                        <div><p class="text-sm font-bold text-slate-900">Aviationlife.gr</p><p class="text-[10px] font-bold uppercase tracking-widest text-slate-500 mt-1">Aviation research</p></div>
+                    </a>
+                </div>
+                <a href="https://dimitriszopounidisdslab.github.io/zopounidis-group/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#0B0E13] text-white px-5 py-3 rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-[#2F4A63] transition shadow-sm">Visit Zopounidis Group <i class="fas fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </section>
+    <!-- Advisory: Zopounidis Analytics & Advisory -->
+    <section id="advisory" class="py-24 bg-[#f8fbff] border-t border-b border-blue-50">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-xs font-bold uppercase tracking-[0.4em] text-blue-600 mb-12">Advisory</h2>
+            <div class="premium-card rounded-[2.5rem] p-10 md:p-14 border-l-4 border-l-[#14213D]">
+                <div class="flex flex-col md:flex-row gap-12 items-start">
+                    <div class="md:w-1/4 w-full flex md:block justify-center">
+                        <img src="zopounidis-logo-300.jpg" alt="Zopounidis Analytics &amp; Advisory logo" class="w-32 h-32 md:w-40 md:h-40 rounded-2xl shadow-xl border border-slate-200">
+                    </div>
+                    <div class="md:w-3/4">
+                        <span class="inline-block bg-[#14213D] text-white text-[10px] font-bold px-4 py-2 rounded-full uppercase tracking-widest mb-6">Business Analytics &amp; Data Science Consultant</span>
+                        <h3 class="text-3xl md:text-4xl font-bold text-slate-900 mb-3">Zopounidis Analytics &amp; Advisory</h3>
+                        <p class="text-blue-700 font-bold uppercase tracking-wide text-sm mb-6">From data to decisions</p>
+                        <p class="text-slate-700 leading-relaxed font-medium mb-5">Performance and sustainability indicators, multi-criteria decision models, decision-support tools and data-driven strategic studies for aviation, tourism, financial institutions, and private and public organisations. All engagements are delivered personally.</p>
+                        <p class="text-sm text-slate-500 font-medium mb-6">A member of <a href="https://dimitriszopounidisdslab.github.io/zopounidis-group/" target="_blank" rel="noopener noreferrer" class="text-[#14213D] font-semibold hover:text-blue-700">Zopounidis Group</a></p>
+                        <div class="flex flex-wrap gap-3">
+                            <a href="https://dimitriszopounidisdslab.github.io/zopounidis-analytics/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#14213D] text-white px-5 py-3 rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-[#2B6E75] transition shadow-sm"><img src="https://raw.githubusercontent.com/dimitriszopounidisdslab/dzopounidis.github.io/main/zopounidis-logo-300.jpg" alt="Zopounidis Analytics" class="h-6 w-6 rounded object-contain"> Company page</a>
+                            <a href="mailto:zopounidis.analytics@gmail.com" class="inline-flex items-center justify-center gap-2 bg-white text-[#14213D] border border-slate-300 px-5 py-3 rounded-xl text-[10px] font-bold uppercase tracking-widest hover:bg-slate-50 transition shadow-sm"><i class="fas fa-envelope"></i> zopounidis.analytics@gmail.com</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Institutional Network -->
+    <section id="network" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-8">
+            <h2 class="text-[11px] font-bold uppercase tracking-[0.5em] text-blue-900 text-center mb-16">Academic & Research Network</h2>
+            <div class="flex flex-wrap justify-center items-center gap-16 md:gap-24">
+                <a href="https://www.dslab.tuc.gr/en/home" target="_blank" class="text-center group">
+                    <img src="ds_lab_logo.jpg" alt="DS Lab Logo" class="h-16 w-auto mx-auto network-logo mb-4">
+                    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-600 transition">Data Science Laboratory</p>
+                </a>
+                <a href="https://www.febsociety.org/" target="_blank" class="text-center group">
+                    <img src="febs_coin.png" alt="FEBS Emblem" class="h-16 w-auto mx-auto network-logo mb-4">
+                    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-900 transition">FEBS</p>
+                </a>
+                <a href="https://ftsai.uom.gr/students/" target="_blank" class="text-center group">
+    <img src="FTSAI Lab Logo.png" alt="FTSAI Lab Logo" class="h-16 w-auto mx-auto network-logo mb-4">
+    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-900 transition">
+        FTSAI Laboratory
+    </p>
+</a>
+                <a href="https://dimitriszopounidisdslab.github.io/DS-Lab-TUC/" target="_blank" class="text-center group">
+                    <div class="h-16 w-16 mx-auto flex items-center justify-center bg-blue-100 rounded-full network-logo mb-4 shadow-sm border border-blue-200">
+                        <i class="fas fa-microchip text-blue-700 text-2xl"></i>
+                    </div>
+                    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-600 transition">Applied AI Lab</p>
+                </a>
+
+                <a href="https://dimitriszopounidisdslab.github.io/cao_hub/" target="_blank" rel="noopener noreferrer" class="text-center group">
+                    <img src="cao_logo.png" alt="Crete Aviation Observatory logo" class="h-16 w-16 object-cover rounded-2xl mx-auto network-logo mb-4 shadow-sm border border-blue-100">
+                    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-600 transition">Crete Aviation Observatory - CAO</p>
+                </a>
+
+                <a href="https://aviationlife.gr/" target="_blank" rel="noopener noreferrer" class="text-center group">
+                    <img src="Aviation_Life_Profile_Pic_2.jpg" alt="AviationLife.gr Logo" class="h-16 w-16 object-contain rounded-2xl mx-auto network-logo mb-4 shadow-sm border border-blue-100 bg-white p-1">
+                    <p class="text-[10px] font-bold text-slate-900 group-hover:text-blue-600 transition">AviationLife.gr</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Book Section -->
+    <section id="book" class="py-32 bg-[#f8fbff] border-t border-blue-50">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="max-w-4xl mx-auto p-10 md:p-16 border-2 border-blue-600 rounded-[2.5rem] bg-white shadow-xl flex flex-col md:flex-row items-center gap-12">
+                <div class="w-48 md:w-60 flex-shrink-0">
+    <img
+        src="book.jpg"
+        alt="Artificial Intelligence and Applications in Management"
+        class="w-full rounded-2xl shadow-xl border border-slate-200"
+    >
+</div>
+                <div class="flex-1 text-center md:text-left">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4 tracking-tight uppercase text-slate-900">Artificial Intelligence and Applications in Management</h2>
+                    <p class="text-lg text-slate-800 mb-6 font-bold">Published Scientific Book | Co-authored with Prof. Constantin Zopounidis & Assistant Professor Angelos Kostis</p>
+                    <a href="https://www.barbounakis.com/product/techniti-noimosyni-kai-efarmoges-sto-manatzment/" target="_blank" class="inline-block bg-blue-600 text-white px-8 py-3 rounded-full font-bold text-xs uppercase tracking-widest hover:bg-deep-blue transition shadow-lg">
+                        View Publication <i class="fas fa-external-link-alt ml-2"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="pt-32 pb-16 bg-white border-t border-blue-100">
+        <div class="max-w-6xl mx-auto px-8">
+            <div class="grid md:grid-cols-2 gap-20 items-end">
+                <div>
+                    <h2 class="text-5xl font-extrabold mb-8 tracking-tighter uppercase text-slate-900">Connect</h2>
+                    <p class="text-blue-700 font-bold mb-12 uppercase text-[11px] tracking-widest">Academia & Industry Research Collaboration</p>
+                    <div class="flex gap-10 text-2xl text-sky-400">
+                        <a href="mailto:zopounidis.analytics@gmail.com" class="hover:text-aviation transition"><i class="fas fa-envelope"></i></a>
+                        <a href="https://www.linkedin.com/in/dimitriszopounidis/" target="_blank" class="hover:text-aviation transition"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://aviationlife.gr" target="_blank" class="hover:text-aviation transition"><i class="fas fa-paper-plane"></i></a>
+                    </div>
+                </div>
+                <div class="text-right">
+                    <p class="text-2xl font-bold mb-4 text-aviation">zopounidis.analytics[at]gmail.com</p>
+                    <p class="text-[10px] font-black uppercase tracking-widest text-slate-900">Data Science Laboratory, Technical University of Crete | Chania, Greece</p>
+                </div>
+            </div>
+            <div class="mt-32 pt-8 border-t border-gray-100 text-center">
+                <p class="text-[10px] text-slate-900 font-bold uppercase tracking-[0.6em]">© 2026 Dimitris Zopounidis | Academia-Industry Research Collaboration</p>
+            </div>
+        </div>
+    </footer>
 <script>
-{
-const btn=document.getElementById('menuBtn'),menu=document.getElementById('menu');
-btn.addEventListener('click',()=>{const o=menu.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
-menu.addEventListener('click',e=>{if(e.target.closest('a')){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){menu.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+    const menuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
 
-}
+    menuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+    });
 </script>
 </body>
 </html>
